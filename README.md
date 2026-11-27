@@ -283,7 +283,6 @@ E-Commerce-Funnel-Analysis/
 - Marketing Attribution Modeling
 - A/B Testing
 - Predictive Conversion Modeling
-- Interactive Power BI Dashboard
 - Real-Time Analytics Pipeline
 
 ---
